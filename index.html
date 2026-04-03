@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="hearts-bg" aria-hidden="true">
+    <span class="heart h1">♥</span>
+    <span class="heart h2">♥</span>
+    <span class="heart h3">♥</span>
+    <span class="heart h4">♥</span>
+    <span class="heart h5">♥</span>
+    <span class="heart h6">♥</span>
+  </div>
+
+  <main class="page">
+    <!-- Page 1: Animated Happy Birthday text -->
+    <section class="section hero" id="top">
+      <div class="hero-content">
+        <!-- <h1 class="title">
+          <span class="title-word t1">Happy</span>
+          <span class="title-word t2">Birthday</span>
+        </h1> -->
+        <p class="hero-typing" data-text="Happy Birthday!"></p>
+        <p class="subtitle">
+          Today is all about you. Scroll down for a little surprise!
+        </p>
+        <button class="scroll-btn" id="scrollToCards">
+          See the celebration ↓
+        </button>
+      </div>
+    </section>
+
+    <!-- Page 2: Multiple photo & wishes cards -->
+    <section class="section cards" id="cards">
+      <div class="card photo-card">
+        <div class="photo-placeholder">
+          <img src="./photos/8e685f4e3f6d3ef31faaf796761c677e.jpg" alt="Birthday cake and balloons"
+            class="photo-image" />
+        </div>
+        <h2 class="card-title">Birthday Celebration</h2>
+        <p class="card-text">
+          Let&apos;s celebrate your special day with smiles, laughter, cake,
+          and memories that shine like the stars.
+        </p>
+      </div>
+
+      <div class="card photo-card sweet-memories-card">
+        <div class="photo-placeholder">
+          <img src="./photos/8e685f4e3f6d3ef31faaf796761c677e.jpg" alt="Friends celebrating together"
+            class="photo-image" />
+        </div>
+        <h2 class="card-title">Sweet Memories</h2>
+        <p class="card-text">
+          Here&apos;s to all the memories we&apos;ve made and all the ones
+          still waiting for us.
+        </p>
+      </div>
+      <div class="card photo-card">
+        <div class="photo-placeholder">
+          <img src="./photos/8e685f4e3f6d3ef31faaf796761c677e.jpg" alt="Colorful birthday decorations"
+            class="photo-image" />
+        </div>
+        <h2 class="card-title">Sweet Memories</h2>
+        <p class="card-text">
+          Here&apos;s to all the memories we&apos;ve made and all the ones
+          still waiting for us.
+        </p>
+      </div>
+      <div class="card-center">
+        <div class="card-center">
+          <div class="card wishes-card wishes-special">
+            <div class="wishes-photo">
+              <span class="wishes-photo-text">Happy Birthday</span>
+            </div>
+            <h2 class="card-title">Birthday Wish</h2>
+            <p class="card-text">
+              May your heart be as light as a feather and your smile as bright
+              as the sun.
+            </p>
+            <p class="card-text">
+              I hope every wish you make today gently finds its way to you and
+              wraps you in warmth, joy, and peace.
+            </p>
+            <p class="card-text">
+              Thank you for filling my world with color, laughter, and little
+              moments that mean everything. You are my favorite reason to smile,
+              today and always.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
